@@ -24,8 +24,8 @@ export default function SwitchToEn() {
   return (
     <div>
       <Link href={router.asPath} locale="en">
-        <motion.a
-          className="fixed block right-7 z-70 "
+        <motion.span
+          className="fixed block right-7 z-70 cursor-pointer"
           style={{ bottom: '105px' }}
           variants={variants}
           initial="initial"
@@ -37,7 +37,7 @@ export default function SwitchToEn() {
           }}
         >
           <span className="block w-8 h-8 bg-center bg-cover border-2 rounded-full border-nord4 elevation-5 z-70 dark:border-nord3 bg-en"></span>
-        </motion.a>
+        </motion.span>
       </Link>
     </div>
   );

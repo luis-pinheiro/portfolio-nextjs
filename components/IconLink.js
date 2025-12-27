@@ -33,11 +33,9 @@ const iconLink = ({ to, icon, title, delay }) => {
         opacity: 0,
       }}
     >
-      <Link href={to}>
-        <a className="">
-          <i className={`${icon} text-4xl sm:text-5xl `}></i>
-          <p className="text-base uppercase sm:text-lg md:text-xl">{title}</p>
-        </a>
+      <Link href={to} className="">
+        <i className={`${icon} text-4xl sm:text-5xl `}></i>
+        <p className="text-base uppercase sm:text-lg md:text-xl">{title}</p>
       </Link>
     </motion.div>
   );

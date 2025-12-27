@@ -48,7 +48,7 @@ const CardWork2 = ({ img, title, description, tags, link, linkCode, linkDeployed
           setShow(!show);
         }}
       />
-      <AnimatePresence exitBeforeEnter>
+      <AnimatePresence mode="wait">
         {show && (
           <motion.div
             className="relative flex flex-col content-between mx-auto rounded-lg opacity-95 w-275px elevation-7 pt-7 card-content bg-nord6 dark:bg-nord1"

@@ -1,11 +1,8 @@
-const nextTranslate = require('next-translate');
+const nextTranslate = require('next-translate-plugin');
 
-module.exports = {
-  // Target must be serverless
-  // target: 'serverless',
-  ...nextTranslate({
-    webpack: (config, { isServer, webpack }) => {
-      return config;
-    },
-  }),
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  reactStrictMode: true,
 };
+
+module.exports = nextTranslate(nextConfig);

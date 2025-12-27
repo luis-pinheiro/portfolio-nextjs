@@ -24,8 +24,8 @@ export default function SwitchToPt() {
   return (
     <div>
       <Link href={router.asPath} locale="pt">
-        <motion.a
-          className="fixed block right-7 z-70"
+        <motion.span
+          className="fixed block right-7 z-70 cursor-pointer"
           style={{ bottom: '190px' }}
           variants={variants}
           initial="initial"
@@ -40,7 +40,7 @@ export default function SwitchToPt() {
             className="block w-8 h-8 bg-center bg-cover border-2 rounded-full border-nord4 elevation-5 z-70 dark:border-nord3"
             style={{ backgroundImage: `url("/images/flags/PT.png")` }}
           ></span>
-        </motion.a>
+        </motion.span>
       </Link>
     </div>
   );

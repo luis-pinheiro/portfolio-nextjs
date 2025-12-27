@@ -35,7 +35,7 @@ function MyApp({ Component, pageProps }) {
        ${isToggled ? 'dark' : ''} bg-profitcreations effect7`}
     >
       <div>
-        <AnimatePresence exitBeforeEnter onExitComplete={handleExitComplete}>
+        <AnimatePresence mode="wait" onExitComplete={handleExitComplete}>
           <Component {...pageProps} key={router.route} />
         </AnimatePresence>
         {showNav && (
