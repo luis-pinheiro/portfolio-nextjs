@@ -17,16 +17,145 @@ body {
 
 body {
   font-family: 'Inter', sans-serif;
-  @apply text-nord2 dark:text-nord4 bg-nord6 dark:bg-nord0 transition-colors duration-300;
+  @apply text-nord2 dark:text-nord4 transition-colors duration-300;
+}
+
+/* Premium Animated Gradient Background */
+.bg-premium-gradient {
+  background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 25%, #0f172a 50%, #164e63 75%, #0f172a 100%);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+  position: relative;
+  overflow: hidden;
+}
+
+.bg-premium-gradient::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background:
+    radial-gradient(circle at 20% 80%, rgba(129, 161, 193, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(136, 192, 208, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 40% 40%, rgba(94, 129, 172, 0.1) 0%, transparent 40%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Floating Orbs Animation */
+.floating-orbs {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.4;
+  animation: float 20s ease-in-out infinite;
+}
+
+.orb-1 {
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(94, 129, 172, 0.6) 0%, transparent 70%);
+  top: -10%;
+  left: -5%;
+  animation-delay: 0s;
+}
+
+.orb-2 {
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(136, 192, 208, 0.5) 0%, transparent 70%);
+  top: 60%;
+  right: -10%;
+  animation-delay: -5s;
+}
+
+.orb-3 {
+  width: 250px;
+  height: 250px;
+  background: radial-gradient(circle, rgba(129, 161, 193, 0.5) 0%, transparent 70%);
+  bottom: 10%;
+  left: 30%;
+  animation-delay: -10s;
+}
+
+.orb-4 {
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(143, 188, 187, 0.4) 0%, transparent 70%);
+  top: 20%;
+  right: 25%;
+  animation-delay: -15s;
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  25% {
+    transform: translate(30px, -30px) scale(1.1);
+  }
+
+  50% {
+    transform: translate(-20px, 20px) scale(0.95);
+  }
+
+  75% {
+    transform: translate(20px, 10px) scale(1.05);
+  }
+}
+
+/* Grid Pattern Overlay */
+.grid-pattern {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 50px 50px;
+  pointer-events: none;
+  z-index: 1;
 }
 
 /* Modern Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
 }
+
 ::-webkit-scrollbar-track {
   background: transparent;
 }
+
 ::-webkit-scrollbar-thumb {
   @apply bg-nord3/40 rounded-full hover:bg-nord3/60;
 }
@@ -36,7 +165,12 @@ body {
   @apply outline-none ring-2 ring-nord8 ring-offset-2 ring-offset-nord6 dark:ring-offset-nord0;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: 'Outfit', sans-serif;
 }
 
@@ -54,7 +188,7 @@ h1, h2, h3, h4, h5, h6 {
   transition: all 0.3s ease-in-out;
 }
 
-input:checked ~ .toggle__dot {
+input:checked~.toggle__dot {
   transform: translateX(100%);
 }
 
@@ -66,9 +200,10 @@ input:checked ~ .toggle__dot {
   font-size: 0.75rem;
   line-height: 0.2rem;
 }
+
 /* Card */
 header,
-#speech > div,
+#speech>div,
 #card-folio {
   backdrop-filter: blur(7px);
   @apply bg-opacity-75 !important;
@@ -87,16 +222,19 @@ header,
   background: linear-gradient(90deg, rgba(0, 104, 249, 0) 0%, rgba(255, 255, 255, 1) 75%, rgba(0, 104, 249, 1) 100%);
   animation: animate1 5s linear infinite;
 }
+
 /* add keyframes for animation*/
 @keyframes animate1 {
   0% {
     left: -100%;
   }
+
   50%,
   100% {
     left: 100%;
   }
 }
+
 /* 2nd line animation*/
 #\32 {
   top: -100%;
@@ -108,16 +246,19 @@ header,
   animation: animate2 5s linear infinite;
   animation-delay: 6.25s;
 }
+
 /* add keyframes*/
 @keyframes animate2 {
   0% {
     top: -100%;
   }
+
   50%,
   100% {
     top: 100%;
   }
 }
+
 /* 3rd line animation*/
 
 #\33 {
@@ -129,15 +270,18 @@ header,
   background: linear-gradient(270deg, rgba(0, 104, 249, 0) 0%, rgba(255, 255, 255, 1) 75%, rgba(0, 104, 249, 1) 100%);
   animation: animate3 5s linear infinite;
 }
+
 @keyframes animate3 {
   0% {
     right: -100%;
   }
+
   50%,
   100% {
     right: 100%;
   }
 }
+
 /* 4th line animation*/
 #\34 {
   bottom: -100%;
@@ -149,10 +293,12 @@ header,
   animation: animate4 5s linear infinite;
   animation-delay: 6.25s;
 }
+
 @keyframes animate4 {
   0% {
     bottom: -100%;
   }
+
   50%,
   100% {
     bottom: 100%;

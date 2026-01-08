@@ -32,9 +32,18 @@ function MyApp({ Component, pageProps }) {
 
   return (
     <div
-      className={`relative flex flex-col justify-center min-h-screen align-middle bg-center bg-no-repeat bg-cover
-       ${isToggled ? 'dark' : ''} bg-profitcreations effect7`}
+      className={`relative flex flex-col justify-center min-h-screen align-middle
+       ${isToggled ? 'dark' : ''} bg-premium-gradient`}
     >
+      {/* Floating Orbs Background */}
+      <div className="floating-orbs">
+        <div className="orb orb-1"></div>
+        <div className="orb orb-2"></div>
+        <div className="orb orb-3"></div>
+        <div className="orb orb-4"></div>
+      </div>
+      {/* Grid Pattern Overlay */}
+      <div className="grid-pattern"></div>
       <DefaultSeo
         titleTemplate="%s | Luis Pinheiro"
         defaultTitle="Luis Pinheiro | E-commerce Developer"
