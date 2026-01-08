@@ -6,20 +6,14 @@ import SocialLinks from './../components/SocialLinks';
 import '@fortawesome/fontawesome-free/css/all.css';
 import AllPagesLayout from './../layouts/allPagesLayout';
 import useTranslation from 'next-translate/useTranslation';
-import Dencrypt from './../components/Dencrypt';
+
 import Image from 'next/image';
 import { motion } from 'framer-motion';
 
 const index = () => {
   let { t } = useTranslation();
 
-  const values = [
-    t('common:dencrypt.1'),
-    t('common:dencrypt.2'),
-    t('common:dencrypt.3'),
-    t('common:dencrypt.4'),
-    t('common:dencrypt.5'),
-  ];
+
 
   const imgVariants = {
     initial: {
@@ -60,7 +54,9 @@ const index = () => {
               </h1>
             </div>
 
-            <Dencrypt values={values} />
+            <div className="flex justify-center w-full text-base text-center dark:text-nord6 dark:text-shadow text-nord3">
+              <p className="max-w-2xl px-4 my-auto">{t('common:intro')}</p>
+            </div>
 
             <div className="flex flex-row flex-wrap content-around justify-center w-full px-5 text-2xl">
               <IconLink

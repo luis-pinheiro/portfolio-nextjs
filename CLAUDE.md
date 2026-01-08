@@ -75,3 +75,7 @@ Translation files are in `locales/{en,pt,nl}/` directories. Page-to-namespace ma
 ## Deployment
 
 Primary deployment to Vercel. Netlify redirect configured in `netlify.toml`.
+
+## Workflow Rules
+
+- **Text Updates**: When the user requests to change text, ALWAYS update the content within the translation files (`locales/{lang}/{namespace}.json`) rather than modifying the component code directly.

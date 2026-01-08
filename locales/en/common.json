@@ -1,5 +1,5 @@
 {
-  "greeting": "Welcome",
+  "greeting": "E-commerce Developer Shopify & Headless Commerce & WordPress Themes and Plugins",
   "pages": {
     "about": "about",
     "work": "work",
@@ -15,5 +15,6 @@
     "3": "I Optimize",
     "4": "I'm a Self-Taught Techie",
     "5": "That's The Difference"
-  }
+  },
+  "intro": "I create high-performance online stores that convert visitors into customers. Specialized in Shopify, Headless Commerce with Next.js, and custom e-commerce solutions."
 }
