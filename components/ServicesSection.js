@@ -40,13 +40,38 @@ export default function ServicesSection() {
     ];
 
     return (
-        <section className="py-16 bg-nord6 dark:bg-nord0" id="services">
+        <section
+            className="section-padding"
+            id="services"
+            style={{
+                background: 'var(--bg-tertiary)'
+            }}
+        >
             <div className="container px-4 mx-auto">
                 <div className="mb-12 text-center">
-                    <h2 className="text-3xl font-bold text-nord1 dark:text-nord6">{t('servicesSection.title')}</h2>
-                    <p className="mt-4 text-xl text-nord3 dark:text-nord4">{t('servicesSection.description')}</p>
+                    <span
+                        className="text-overline inline-block mb-4"
+                        style={{ color: 'var(--color-primary-500)' }}
+                    >
+                        {t('common:whatIOffer') || 'What I Offer'}
+                    </span>
+                    <h2
+                        className="h2"
+                        style={{ color: 'var(--text-primary)' }}
+                    >
+                        {t('servicesSection.title')}
+                    </h2>
+                    <p
+                        className="text-lead mt-4 max-w-2xl mx-auto"
+                        style={{ color: 'var(--text-secondary)' }}
+                    >
+                        {t('servicesSection.description')}
+                    </p>
                 </div>
-                <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+                <div
+                    className="grid md:grid-cols-2 lg:grid-cols-3"
+                    style={{ gap: 'var(--space-8)' }}
+                >
                     {services.map((service) => (
                         <ServiceCard
                             key={service.key}

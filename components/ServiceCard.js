@@ -2,12 +2,31 @@ import React from 'react';
 
 export default function ServiceCard({ title, description, icon }) {
     return (
-        <div className="p-6 transition-all duration-300 bg-white rounded-lg shadow-md hover:shadow-2xl hover:-translate-y-2 dark:bg-nord1">
-            <div className="flex items-center justify-center w-12 h-12 mb-4 text-white rounded-full bg-nord14">
+        <div className="card card-elevated group cursor-pointer" style={{
+            background: 'var(--bg-secondary)',
+            borderColor: 'var(--border-subtle)'
+        }}>
+            <div
+                className="flex items-center justify-center w-12 h-12 mb-4 text-white rounded-xl transition-all duration-300 group-hover:scale-110"
+                style={{
+                    background: 'linear-gradient(135deg, var(--color-primary-600), var(--color-primary-500))',
+                    boxShadow: 'var(--shadow-glow-primary)'
+                }}
+            >
                 {icon}
             </div>
-            <h3 className="mb-2 text-xl font-bold text-nord0 dark:text-nord6">{title}</h3>
-            <p className="text-nord3 dark:text-nord4">{description}</p>
+            <h3
+                className="h5 mb-2"
+                style={{ color: 'var(--text-primary)' }}
+            >
+                {title}
+            </h3>
+            <p
+                className="text-body-sm"
+                style={{ color: 'var(--text-secondary)' }}
+            >
+                {description}
+            </p>
         </div>
     );
 }

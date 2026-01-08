@@ -5,17 +5,31 @@ export default function Button({
     type = "button",
     onClick,
     className = "",
-    fullWidth = false
+    fullWidth = false,
+    variant = "primary",
+    size = "md"
 }) {
-    const baseClasses = "px-4 py-2 text-xs font-bold uppercase transition-all duration-150 rounded outline-none text-nord1 bg-nord14 elevation-1 hover:bg-nord7 hover:elevation-2";
-    const widthClass = fullWidth ? "block w-full" : "inline-block";
+    // Using design system classes
+    const baseClasses = "btn";
+    const sizeClasses = {
+        sm: "btn-sm",
+        md: "btn-md",
+        lg: "btn-lg"
+    };
+    const variantClasses = {
+        primary: "btn-primary",
+        secondary: "btn-secondary",
+        outline: "btn-outline",
+        ghost: "btn-ghost",
+        accent: "btn-accent"
+    };
+    const widthClass = fullWidth ? "w-full" : "";
 
     return (
         <button
             type={type}
-            className={`${widthClass} ${baseClasses} ${className}`}
+            className={`${baseClasses} ${sizeClasses[size]} ${variantClasses[variant]} ${widthClass} ${className}`}
             onClick={onClick}
-            style={{ transition: 'all .15s ease' }}
         >
             {children}
         </button>

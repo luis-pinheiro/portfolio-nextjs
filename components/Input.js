@@ -8,19 +8,32 @@ export default function Input({
     placeholder,
     required = false,
     className = "",
+    error = "",
+    size = "md",
     ...props
 }) {
     const inputId = id || name;
 
+    // Size classes
+    const sizeClasses = {
+        sm: "input-sm",
+        md: "",
+        lg: "input-lg"
+    };
+
+    // Error state
+    const errorClass = error ? "input-error" : "";
+
     return (
         <div className={`block ${className}`}>
             {label && (
-                <>
-                    <label htmlFor={inputId} className="capitalize text-nord6 dark:text-shadow">
-                        {label}
-                    </label>
-                    <br />
-                </>
+                <label
+                    htmlFor={inputId}
+                    className="label"
+                    style={{ color: 'var(--text-primary)' }}
+                >
+                    {label}
+                </label>
             )}
             <input
                 type={type}
@@ -28,9 +41,12 @@ export default function Input({
                 id={inputId}
                 required={required}
                 placeholder={placeholder}
-                className="block w-full mt-1 border-gray-200 rounded-md shadow-sm text-nord1 bg-nord6 focus:border-gray-400 focus:ring focus:ring-nord5 focus:ring-opacity-50"
+                className={`input ${sizeClasses[size]} ${errorClass}`}
                 {...props}
             />
+            {error && (
+                <p className="helper-text helper-text-error">{error}</p>
+            )}
         </div>
     );
 }
