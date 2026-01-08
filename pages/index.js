@@ -1,4 +1,5 @@
-import Head from 'next/head';
+import { NextSeo, SocialProfileJsonLd } from 'next-seo';
+import Link from 'next/link';
 import { PlayContext } from './_app';
 import CardFolio from './../components/CardFolio';
 import IconLink from '../components/IconLink';
@@ -12,7 +13,7 @@ import { motion } from 'framer-motion';
 
 import ServicesSection from '../components/ServicesSection';
 
-const index = () => {
+const Home = () => {
   let { t } = useTranslation();
 
   const imgVariants = {
@@ -26,10 +27,34 @@ const index = () => {
 
   return (
     <div className="flex flex-col items-center justify-center w-full">
-      <Head>
-        <title>Luis Pinheiro | Portfolio</title>
-        <link rel="icon" href="./favicon_io/favicon.ico" />
-      </Head>
+      <NextSeo
+        title="Luis Pinheiro | E-commerce Developer"
+        description={t('common:intro')}
+        canonical="https://luispinheiro.dev/"
+        openGraph={{
+          url: 'https://luispinheiro.dev/',
+          title: 'Luis Pinheiro | E-commerce Developer',
+          description: t('common:intro'),
+          images: [
+            {
+              url: 'https://luispinheiro.dev/images/profile1.png',
+              width: 150,
+              height: 150,
+              alt: 'Luis Pinheiro Profile',
+            },
+          ],
+        }}
+      />
+      <SocialProfileJsonLd
+        type="Person"
+        name="Luis Pinheiro"
+        url="https://luispinheiro.dev"
+        sameAs={[
+          'https://www.linkedin.com/in/luis-pinheiro',
+          'https://github.com/luis-pinheiro',
+          'https://dev.to/luispinheiro',
+        ]}
+      />
 
       <div className="grid place-items-center w-full max-w-4xl mx-auto mb-10">
         <motion.div
@@ -58,6 +83,14 @@ const index = () => {
 
               <div className="flex justify-center w-full text-base text-center dark:text-nord6 dark:text-shadow text-nord3">
                 <p className="max-w-2xl px-4 my-auto">{t('common:intro')}</p>
+              </div>
+
+              <div className="flex justify-center w-full mt-8">
+                <Link href="/contact">
+                  <button className="px-8 py-3 text-lg font-bold text-white transition-transform transform rounded-full shadow-lg bg-nord14 hover:scale-105 hover:bg-nord13 hover:shadow-2xl">
+                    Hire Me
+                  </button>
+                </Link>
               </div>
 
               <div className="flex flex-row flex-wrap content-around justify-center w-full px-5 text-2xl">
@@ -114,6 +147,6 @@ const index = () => {
   );
 };
 
-index.Layout = AllPagesLayout;
+Home.Layout = AllPagesLayout;
 
-export default index;
+export default Home;

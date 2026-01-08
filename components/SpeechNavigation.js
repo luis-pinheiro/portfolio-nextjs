@@ -1,20 +1,18 @@
 import React, { useState, useEffect } from 'react';
-import Pt from './SpeechRecognitionPt';
-import Nl from './SpeechRecognitionNl';
-import En from './SpeechRecognitionEn';
+import SpeechRecognitionComponent from './SpeechRecognition';
 import { useRouter } from 'next/router';
 
 const SpeechNavigation = () => {
-  let locale = useRouter().locale;
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
+    // eslint-disable-next-line
     setMounted(true);
   }, []);
 
   if (!mounted) return null;
 
-  return <>{locale === 'en' ? <En /> : locale === 'pt' ? <Pt /> : <Nl />}</>;
+  return <SpeechRecognitionComponent />;
 };
 
 export default SpeechNavigation;

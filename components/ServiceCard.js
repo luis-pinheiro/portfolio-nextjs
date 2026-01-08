@@ -2,7 +2,7 @@ import React from 'react';
 
 export default function ServiceCard({ title, description, icon }) {
     return (
-        <div className="p-6 transition-all duration-300 bg-white rounded-lg shadow-md hover:shadow-xl hover:scale-105 dark:bg-nord1">
+        <div className="p-6 transition-all duration-300 bg-white rounded-lg shadow-md hover:shadow-2xl hover:-translate-y-2 dark:bg-nord1">
             <div className="flex items-center justify-center w-12 h-12 mb-4 text-white rounded-full bg-nord14">
                 {icon}
             </div>

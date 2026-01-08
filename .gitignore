@@ -42,3 +42,13 @@ yarn-error.log*
 
 # Local Netlify folder
 .netlify
+
+# AI
+.agent
+.shared
+.claude
+.specify
+memory
+spec-kit-antigravity
+specs
+specs003-seo-conversion-optimization

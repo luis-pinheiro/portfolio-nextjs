@@ -2,20 +2,26 @@ import CardFolio from '../components/CardFolio';
 import CardHeader from '../components/CardHeader';
 import '@fortawesome/fontawesome-free';
 import SocialLinks from '../components/SocialLinks';
-import Head from 'next/head';
+import { NextSeo } from 'next-seo';
 import useTranslation from 'next-translate/useTranslation';
 import AllPagesLayout from '../layouts/allPagesLayout';
 import Image from 'next/image';
 import Certifications from './../components/Certifications';
 
-const about = (props) => {
+const About = (props) => {
   let { t } = useTranslation('about');
   return (
     <div>
-      <Head>
-        <title>Luis Pinheiro | Portfolio</title>
-        <link rel="icon" href="./favicon_io/favicon.ico" />
-      </Head>
+      <NextSeo
+        title={`${t('common:pages.about')} | Luis Pinheiro`}
+        description={t('about:description')}
+        canonical="https://luispinheiro.dev/about"
+        openGraph={{
+          url: 'https://luispinheiro.dev/about',
+          title: `${t('common:pages.about')} | Luis Pinheiro`,
+          description: t('about:description'),
+        }}
+      />
       <CardHeader icon="fas fa-user-circle" title={t('common:pages.about')} />
       <div className="grid mx-auto mt-20 -mb-20 place-items-center">
         <Image
@@ -108,10 +114,10 @@ const about = (props) => {
   );
 };
 
-about.Layout = AllPagesLayout;
+About.Layout = AllPagesLayout;
 
 export function getStaticProps() {
   return { props: {} };
 }
 
-export default about;
+export default About;

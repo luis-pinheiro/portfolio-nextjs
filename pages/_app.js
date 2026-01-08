@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { DefaultSeo } from 'next-seo';
 import Switch from './../components/Switch2';
 import 'tailwindcss/tailwind.css';
 import '../styles/globals.css';
@@ -34,6 +35,22 @@ function MyApp({ Component, pageProps }) {
       className={`relative flex flex-col justify-center min-h-screen align-middle bg-center bg-no-repeat bg-cover
        ${isToggled ? 'dark' : ''} bg-profitcreations effect7`}
     >
+      <DefaultSeo
+        titleTemplate="%s | Luis Pinheiro"
+        defaultTitle="Luis Pinheiro | E-commerce Developer"
+        description="Expert E-commerce Developer specializing in Shopify, Next.js, and Headless Commerce solutions."
+        openGraph={{
+          type: 'website',
+          locale: 'en_US',
+          url: 'https://luispinheiro.dev/',
+          site_name: 'Luis Pinheiro Portfolio',
+        }}
+        twitter={{
+          handle: '@luispinheiro',
+          site: '@luispinheiro',
+          cardType: 'summary_large_image',
+        }}
+      />
       <div>
         <AnimatePresence mode="wait" onExitComplete={handleExitComplete}>
           <Component {...pageProps} key={router.route} />

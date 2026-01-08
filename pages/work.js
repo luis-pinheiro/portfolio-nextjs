@@ -6,10 +6,10 @@ import '@fortawesome/fontawesome-free';
 import CardWork from '../components/CardWork2';
 import AllPagesLayout from '../layouts/allPagesLayout';
 import useTranslation from 'next-translate/useTranslation';
-import Head from 'next/head';
+import { NextSeo } from 'next-seo';
 import Button from '../components/Button';
 
-const work = (props) => {
+const Work = (props) => {
   let { t } = useTranslation('work');
   const [filter, setFilter] = useState('all');
 
@@ -185,10 +185,16 @@ const work = (props) => {
 
   return (
     <div>
-      <Head>
-        <title>Luis Pinheiro | Portfolio</title>
-        <link rel="icon" href="./favicon_io/favicon.ico" />
-      </Head>
+      <NextSeo
+        title={`${t('common:pages.work')} | Luis Pinheiro`}
+        description="Check out my latest e-commerce and web development projects."
+        canonical="https://luispinheiro.dev/work"
+        openGraph={{
+          url: 'https://luispinheiro.dev/work',
+          title: `${t('common:pages.work')} | Luis Pinheiro`,
+          description: "Check out my latest e-commerce and web development projects.",
+        }}
+      />
       <CardHeader icon="fas fa-briefcase" title={t('common:pages.work')} />
 
       <CardFolio classes="">
@@ -231,10 +237,10 @@ const work = (props) => {
   );
 };
 
-work.Layout = AllPagesLayout;
+Work.Layout = AllPagesLayout;
 
 export function getStaticProps() {
   return { props: {} };
 }
 
-export default work;
+export default Work;

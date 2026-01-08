@@ -6,10 +6,17 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ```bash
 npm run dev          # Start development server
+npm run devi         # Start dev server with Node inspector
 npm run build        # Build for production
 npm start            # Start production server
+npm run lint         # Run ESLint
+npm run test         # Run Vitest tests
 npm run tcv          # Tailwind config viewer
 ```
+
+### Testing
+
+Tests use Vitest with jsdom environment and React Testing Library. Test files are co-located with components (e.g., `Component.test.jsx`).
 
 ## Tech Stack
 
@@ -18,6 +25,7 @@ npm run tcv          # Tailwind config viewer
 - **Animation**: Framer Motion 11, Animate.css
 - **i18n**: next-translate (English, Portuguese, Dutch)
 - **Forms**: Formspree integration with axios
+- **SEO**: next-seo, next-sitemap (auto-generates on build)
 
 ## Architecture
 
@@ -63,6 +71,10 @@ Translation files are in `locales/{en,pt,nl}/` directories. Page-to-namespace ma
 - Heavy use of Framer Motion for entrance/exit animations
 - Staggered animations with increasing delays for visual hierarchy
 - Components check conditions before rendering optional elements (e.g., link availability)
+
+### Notable Features
+
+- **Speech Navigation**: Voice-controlled navigation using react-speech-recognition (Chrome recommended)
 
 ## Key Files
 

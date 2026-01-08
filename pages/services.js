@@ -1,14 +1,25 @@
+import { NextSeo } from 'next-seo';
 import '@fortawesome/fontawesome-free';
 import CardFolio from '../components/CardFolio';
 import CardHeader from '../components/CardHeader';
 import AllPagesLayout from '../layouts/allPagesLayout';
 import useTranslation from 'next-translate/useTranslation';
 
-const services = (props) => {
+const Services = (props) => {
   let { t } = useTranslation();
   return (
     // <CardFolio classes="w-screen h-screen">
     <div>
+      <NextSeo
+        title={`${t('common:pages.services')} | Luis Pinheiro`}
+        description="Web development services including Shopify, Headless Commerce, and WordPress."
+        canonical="https://luispinheiro.dev/services"
+        openGraph={{
+          url: 'https://luispinheiro.dev/services',
+          title: `${t('common:pages.services')} | Luis Pinheiro`,
+          description: "Web development services including Shopify, Headless Commerce, and WordPress.",
+        }}
+      />
       <CardHeader icon="fab fa-whmcs" title={t('common:pages.services')} />
       <CardFolio classes="">
         <div className="container flex flex-row flex-wrap content-around flex-1 h-full mx-auto ">
@@ -51,10 +62,10 @@ const services = (props) => {
     </div>
   );
 };
-services.Layout = AllPagesLayout;
+Services.Layout = AllPagesLayout;
 
 export function getStaticProps() {
   return { props: {} };
 }
 
-export default services;
+export default Services;

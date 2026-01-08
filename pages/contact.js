@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { NextSeo } from 'next-seo';
 import CardFolio from './../components/CardFolio';
 import CardHeader from './../components/CardHeader';
 import '@fortawesome/fontawesome-free';
@@ -7,18 +8,29 @@ import AllPagesLayout from './../layouts/allPagesLayout';
 import useTranslation from 'next-translate/useTranslation';
 import ContactFormVercel from '../components/ContactFormVercel';
 
-const contact = (props) => {
+const Contact = (props) => {
   const [success, setSuccess] = useState(false);
 
   let { t } = useTranslation();
 
   useEffect(() => {
     if (window.location.search.includes('success=true')) {
+      // eslint-disable-next-line
       setSuccess(true);
     }
   }, []);
   return (
     <div>
+      <NextSeo
+        title={`${t('common:pages.contact')} | Luis Pinheiro`}
+        description="Contact me for your next Shopify, Next.js or e-commerce project."
+        canonical="https://luispinheiro.dev/contact"
+        openGraph={{
+          url: 'https://luispinheiro.dev/contact',
+          title: `${t('common:pages.contact')} | Luis Pinheiro`,
+          description: "Contact me for your next Shopify, Next.js or e-commerce project.",
+        }}
+      />
       <CardHeader icon="fas fa-envelope" title={t('common:pages.contact')} />
       <CardFolio classes="">
         <div className="flex flex-col items-center flex-auto h-full sm:flex-row ">
@@ -48,10 +60,10 @@ const contact = (props) => {
     </div>
   );
 };
-contact.Layout = AllPagesLayout;
+Contact.Layout = AllPagesLayout;
 
 export function getStaticProps() {
   return { props: {} };
 }
 
-export default contact;
+export default Contact;
