@@ -29,8 +29,22 @@ const CardHeader = ({ icon, title }) => {
             {title}
           </p>
         </div>
-      </div>
-    </header>
+        <div className="inline-flex justify-end mr-0">
+          <Link href="/contact">
+            <motion.span
+              className="px-4 py-2 text-base font-semibold text-center rounded-full shadow-md outline-none cursor-pointer text-nord1 bg-nord14 elevation-1 hover:bg-nord7 hover:elevation-2"
+              whileHover={{ scale: 1.1 }}
+              transition={{
+                type: 'spring',
+                stiffness: 500,
+              }}
+            >
+              <i className="mr-2 fas fa-paper-plane"></i> {t('common:hireMe')}
+            </motion.span>
+          </Link>
+        </div>
+      </div >
+    </header >
   );
 };
 

@@ -9,12 +9,37 @@
   "siteStatus": "under construction",
   "goBackButton": "Go Back",
   "404": "404 - Page Not Found",
+  "hireMe": "Hire Me",
+  "serviceInterest": "I'm interested in:",
   "dencrypt": {
     "1": "I Design",
     "2": "I Create",
     "3": "I Optimize",
     "4": "I'm a Self-Taught Techie",
     "5": "That's The Difference"
+  },
+  "servicesSection": {
+    "title": "My Services",
+    "description": "What I can do for you"
+  },
+  "serviceList": {
+    "shopify": {
+      "title": "Shopify Development",
+      "description": "Custom themes and app integrations for your store."
+    },
+    "headless": {
+      "title": "Headless Commerce",
+      "description": "High-performance storefronts with Next.js."
+    },
+    "wordpress": {
+      "title": "WordPress Solutions",
+      "description": "Custom themes and plugins optimized for speed."
+    }
+  },
+  "projectType": {
+    "clientWork": "Client Work",
+    "personalProject": "Personal Project",
+    "all": "All Projects"
   },
   "intro": "I create high-performance online stores that convert visitors into customers. Specialized in Shopify, Headless Commerce with Next.js, and custom e-commerce solutions."
 }

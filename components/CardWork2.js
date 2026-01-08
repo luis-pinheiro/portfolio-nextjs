@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence, useAnimation } from 'framer-motion';
 
-const CardWork2 = ({ img, title, description, tags, link, linkCode, linkDeployed, codepenLink }) => {
+const CardWork2 = ({ img, title, description, tags, link, linkCode, linkDeployed, codepenLink, type = 'personal' }) => {
   const [show, setShow] = useState(false);
 
   // const controls = useAnimation();
@@ -37,11 +37,15 @@ const CardWork2 = ({ img, title, description, tags, link, linkCode, linkDeployed
   }
 
   return (
-    <div className="mx-auto card">
+    <div className="relative mx-auto card">
+      {type === 'client' && (
+        <span className="absolute z-30 px-2 py-1 text-xs font-bold text-white uppercase rounded shadow top-2 right-2 bg-nord11 elevation-2">
+          Client Work
+        </span>
+      )}
       <img
-        className={`relative  object-cover object-center rounded-lg cursor-pointer img-card elevation-4 hover:elevation-12 transform duration-75 ${
-          show ? ' scale-105 z-10 elevation-10' : 'z-20'
-        }`}
+        className={`relative  object-cover object-center rounded-lg cursor-pointer img-card elevation-4 hover:elevation-12 transform duration-75 ${show ? ' scale-105 z-10 elevation-10' : 'z-20'
+          }`}
         src={img}
         alt={title}
         onClick={() => {

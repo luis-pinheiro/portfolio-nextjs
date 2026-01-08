@@ -34,6 +34,22 @@ export default function ContactForm(props) {
           />
         </div>
         <div className="block">
+          <label htmlFor="serviceInterest" className="capitalize text-nord6 dark:text-shadow">
+            {t('common:serviceInterest')}
+          </label>{' '}
+          <br />
+          <select
+            name="serviceInterest"
+            id="serviceInterest"
+            className="block w-full mt-1 border-gray-200 rounded-md shadow-sm text-nord1 bg-nord6 focus:border-gray-400 focus:ring focus:ring-nord5 focus:ring-opacity-50"
+          >
+            <option value="general">General Inquiry</option>
+            <option value="shopify">{t('common:serviceList.shopify.title')}</option>
+            <option value="headless">{t('common:serviceList.headless.title')}</option>
+            <option value="wordpress">{t('common:serviceList.wordpress.title')}</option>
+          </select>
+        </div>
+        <div className="block">
           <label htmlFor="yourmessage" className="capitalize text-nord6 dark:text-shadow">
             {props.message}
           </label>{' '}

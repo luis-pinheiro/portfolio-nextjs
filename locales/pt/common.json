@@ -9,12 +9,37 @@
   "siteStatus": "em construção",
   "goBackButton": "Voltar",
   "404": "404 - Página não encontrada",
+  "hireMe": "Contrate-me",
+  "serviceInterest": "Estou interessado em:",
   "dencrypt": {
     "1": "Eu desenho",
     "2": "Eu crio",
     "3": "Eu Otimizo",
     "4": "Sou um técnico autodidata",
     "5": "Essa é a diferença"
+  },
+  "servicesSection": {
+    "title": "Meus Serviços",
+    "description": "O que posso fazer por você"
+  },
+  "serviceList": {
+    "shopify": {
+      "title": "Desenvolvimento Shopify",
+      "description": "Temas personalizados e integrações para sua loja."
+    },
+    "headless": {
+      "title": "Headless Commerce",
+      "description": "Lojas de alta performance com Next.js."
+    },
+    "wordpress": {
+      "title": "Soluções WordPress",
+      "description": "Temas e plugins personalizados otimizados para velocidade."
+    }
+  },
+  "projectType": {
+    "clientWork": "Trabalho de Cliente",
+    "personalProject": "Projeto Pessoal",
+    "all": "Todos os Projetos"
   },
   "intro": "Crio lojas online de alta performance que convertem visitantes em clientes. Especializado em Shopify, Headless Commerce com Next.js, e soluções custom para e-commerce."
 }
