@@ -38,11 +38,11 @@ const SocialLinks = ({ className, icon, url }) => {
       exit="exit"
     >
       <a
-        className={`${className} text-nord3 dark:text-nord6 dark:hover:text-nord5 dark:text-shadow  text-2xl`}
+        className={`${className} text-nord3 dark:text-nord6 dark:hover:text-nord5 dark:text-shadow text-2xl transition-colors duration-300`}
         href={url}
         target="_blank"
       >
-        <i className={`${icon} text-nord3 dark:text-nord6 dark:hover:text-nord5 dark:text-shadow `}></i>
+        <i className={`${icon} text-nord3 dark:text-nord6 hover:text-nord10 dark:hover:text-nord9 transition-all duration-300`}></i>
       </a>
     </motion.div>
   );

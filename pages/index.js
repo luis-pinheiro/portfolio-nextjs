@@ -63,43 +63,45 @@ const Home = () => {
           initial="initial"
           animate="animate"
         >
-          <Image
-            src="/images/profile1.png"
-            alt="Picture of the author"
-            className="border-8 rounded-full border-opacity-90 profile-img border-nord4 dark:border-nord0"
-            width={150}
-            height={150}
-          />
+          <div className="relative p-1 rounded-full bg-gradient-to-tr from-nord10 via-nord8 to-nord9 shadow-glow-lg">
+            <Image
+              src="/images/profile1.png"
+              alt="Picture of the author"
+              className="rounded-full border-4 border-white dark:border-nord0"
+              width={160}
+              height={160}
+            />
+          </div>
         </motion.div>
 
         <CardFolio classes="mb-10 w-full">
           <div className="flex flex-col w-full h-full justify-evenly">
             <div className="grid w-full h-full mx-auto place-items-center">
-              <div className="mt-24 ">
-                <h1 className="text-nord3 text-7xl md:text-8xl xl:text-9xl dark:text-nord6 dark:text-shadow tangerine">
+              <div className="mt-12 md:mt-24 space-y-6">
+                <h1 className="text-nord3 text-5xl md:text-7xl xl:text-8xl font-display font-extrabold tracking-tight dark:text-gray-100 drop-shadow-lg">
                   {t('common:greeting')}
                 </h1>
               </div>
 
-              <div className="flex justify-center w-full text-base text-center dark:text-nord6 dark:text-shadow text-nord3">
-                <p className="max-w-2xl px-4 my-auto">{t('common:intro')}</p>
+              <div className="flex justify-center w-full text-lg md:text-xl text-center dark:text-gray-300 text-nord3 font-light mt-6">
+                <p className="max-w-3xl px-6 my-auto leading-relaxed">{t('common:intro')}</p>
               </div>
 
-              <div className="flex justify-center w-full mt-8">
+              <div className="flex justify-center w-full mt-10">
                 <Link href="/contact">
-                  <button className="px-8 py-3 text-lg font-bold text-white transition-transform transform rounded-full shadow-lg bg-nord14 hover:scale-105 hover:bg-nord13 hover:shadow-2xl">
+                  <button className="relative px-8 py-4 text-lg font-bold text-white transition-all transform rounded-full shadow-lg bg-gradient-to-r from-nord10 to-nord9 hover:scale-105 hover:shadow-glow hover:translate-y-[-2px] focus:ring-4 focus:ring-nord9/50">
                     Hire Me
                   </button>
                 </Link>
               </div>
 
-              <div className="flex flex-row flex-wrap content-around justify-center w-full px-5 text-2xl">
+              <div className="flex flex-row flex-wrap content-around justify-center w-full gap-8 px-5 mt-12 text-2xl md:text-3xl">
                 <IconLink
                   delay="animate__delay-4s"
                   to="/about"
                   icon="fas fa-user-circle"
                   title={t('common:pages.about')}
-                ></IconLink>
+                />
                 <IconLink delay="animate__delay-1s" to="/work" icon="fas fa-briefcase" title={t('common:pages.work')} />
                 <IconLink
                   delay="animate__delay-2s"

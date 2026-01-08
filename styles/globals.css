@@ -10,23 +10,34 @@ body {
 } */
 
 @font-face {
-  font-family: tangerine;
-  src: url('/fonts/Tangerine/Tangerine-Regular.ttf');
-  font-display: swap;
-}
-@font-face {
-  font-family: oswald;
-  src: url('/fonts/Oswald/Oswald-VariableFont_wght.ttf');
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Source Code Pro';
-  src: url('/fonts/Source_Code_Pro/SourceCodePro-Regular.ttf');
+  font-family: 'Inter';
+  src: local('Inter'), url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
   font-display: swap;
 }
 
 body {
-  font-family: 'Oswald', sans-serif;
+  font-family: 'Inter', sans-serif;
+  @apply text-nord2 dark:text-nord4 bg-nord6 dark:bg-nord0 transition-colors duration-300;
+}
+
+/* Modern Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-nord3/40 rounded-full hover:bg-nord3/60;
+}
+
+/* Modern Focus States */
+:focus-visible {
+  @apply outline-none ring-2 ring-nord8 ring-offset-2 ring-offset-nord6 dark:ring-offset-nord0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
 }
 
 .img-card {
@@ -45,16 +56,6 @@ body {
 
 input:checked ~ .toggle__dot {
   transform: translateX(100%);
-}
-
-/* End Toggle Button */
-
-.oswald {
-  font-family: 'Oswald', serif;
-}
-
-.tangerine {
-  font-family: 'Tangerine', serif;
 }
 
 .code {

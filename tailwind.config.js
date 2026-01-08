@@ -6,9 +6,15 @@ module.exports = {
 
   theme: {
     extend: {
+      fontFamily: {
+        sans: ['Inter', 'sans-serif'],
+        display: ['Outfit', 'sans-serif'],
+      },
       boxShadow: {
         drop: '0 2px 8px 0 rgba(0,0,0,0.14)',
         white: '0px 1px 7px 0px rgba(255,255,255,255.75)',
+        glow: '0 0 20px rgba(129, 161, 193, 0.5)',
+        'glow-lg': '0 0 30px rgba(129, 161, 193, 0.6)',
       },
       backgroundImage: {
         patternLight: "url('/patterns/double-bubble-outline.png')",
@@ -61,6 +67,20 @@ module.exports = {
         nord13: '#EBCB8B',
         nord14: '#A3BE8C',
         nord15: '#B48EAD',
+      },
+      animation: {
+        'fade-in': 'fadeIn 1s ease-out',
+        'slide-up': 'slideUp 0.8s ease-out',
+      },
+      keyframes: {
+        fadeIn: {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
+        slideUp: {
+          '0%': { transform: 'translateY(20px)', opacity: '0' },
+          '100%': { transform: 'translateY(0)', opacity: '1' },
+        },
       },
     },
   },
