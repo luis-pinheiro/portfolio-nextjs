@@ -22,14 +22,12 @@ body {
 
 body {
   font-family: 'Inter', sans-serif;
-  @apply text-nord2 dark:text-nord4 transition-colors duration-300;
+  @apply bg-nearBlack text-offWhite transition-colors duration-300;
 }
 
 /* Premium Animated Gradient Background */
 .bg-premium-gradient {
-  background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 25%, #0f172a 50%, #164e63 75%, #0f172a 100%);
-  background-size: 400% 400%;
-  animation: gradientShift 15s ease infinite;
+  background: #000000;
   position: relative;
   overflow: hidden;
 }
@@ -71,6 +69,7 @@ body {
   overflow: hidden;
   z-index: 0;
   pointer-events: none;
+  display: none;
 }
 
 .orb {
@@ -150,6 +149,7 @@ body {
   background-size: 50px 50px;
   pointer-events: none;
   z-index: 1;
+  display: none;
 }
 
 /* Modern Scrollbar */
@@ -167,7 +167,7 @@ body {
 
 /* Modern Focus States */
 :focus-visible {
-  @apply outline-none ring-2 ring-nord8 ring-offset-2 ring-offset-nord6 dark:ring-offset-nord0;
+  @apply outline-none ring-2 ring-accent-400 ring-offset-2 ring-offset-offWhite dark:ring-offset-nord0;
 }
 
 h1,
