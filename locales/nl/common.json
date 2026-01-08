@@ -1,5 +1,5 @@
 {
-  "greeting": "Welkom",
+  "greeting": "E-commerce Developer Shopify & Headless Commerce & WordPress Thema's en Plugins",
   "pages": {
     "about": "over",
     "work": "werk",
@@ -15,5 +15,6 @@
     "3": "Ik optimaliseer",
     "4": "Ik ben een techneut die zichzelf geleerd heeft",
     "5": "Dat is het verschil"
-  }
+  },
+  "intro": "Ik creëer high-performance webshops die bezoekers converteren naar klanten. Gespecialiseerd in Shopify, Headless Commerce met Next.js en maatwerk e-commerce oplossingen."
 }
