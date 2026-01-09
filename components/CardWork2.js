@@ -1,7 +1,16 @@
-import React, { useState, useEffect } from 'react';
-import { motion, AnimatePresence, useAnimation } from 'framer-motion';
+import React, { useState, useEffect } from "react";
+import { motion, AnimatePresence, useAnimation } from "framer-motion";
 
-const CardWork2 = ({ img, title, description, tags, link, linkCode, linkDeployed, codepenLink }) => {
+const CardWork2 = ({
+  img,
+  title,
+  description,
+  tags,
+  link,
+  linkCode,
+  linkDeployed,
+  codepenLink,
+}) => {
   const [show, setShow] = useState(false);
 
   // const controls = useAnimation();
@@ -17,22 +26,22 @@ const CardWork2 = ({ img, title, description, tags, link, linkCode, linkDeployed
   // }, []);
 
   let website = true;
-  if (link === '') {
+  if (link === "") {
     website = false;
   }
 
   let code = true;
-  if (linkCode === '') {
+  if (linkCode === "") {
     code = false;
   }
 
   let deployed = true;
-  if (linkDeployed === '') {
+  if (linkDeployed === "") {
     deployed = false;
   }
 
   let codepen = true;
-  if (codepenLink === '') {
+  if (codepenLink === "") {
     codepen = false;
   }
 
@@ -40,7 +49,7 @@ const CardWork2 = ({ img, title, description, tags, link, linkCode, linkDeployed
     <div className="mx-auto card">
       <img
         className={`relative  object-cover object-center rounded-lg cursor-pointer img-card elevation-4 hover:elevation-12 transform duration-75 ${
-          show ? ' scale-105 z-10 elevation-10' : 'z-20'
+          show ? " scale-105 z-10 elevation-10" : "z-20"
         }`}
         src={img}
         alt={title}
@@ -59,7 +68,7 @@ const CardWork2 = ({ img, title, description, tags, link, linkCode, linkDeployed
               opacity: 0,
             }}
             animate={{
-              height: '290px',
+              height: "290px",
 
               y: [0, 15, -15],
               opacity: 1,
@@ -102,7 +111,7 @@ const CardWork2 = ({ img, title, description, tags, link, linkCode, linkDeployed
               {description}
             </motion.p>
             <div className="flex flex-wrap content-around justify-center text-center ">
-              {tags.split(' ').map((tag) => {
+              {tags.split(" ").map((tag) => {
                 return (
                   <motion.span
                     key={tag}
@@ -143,7 +152,7 @@ const CardWork2 = ({ img, title, description, tags, link, linkCode, linkDeployed
                     scale: 1.3,
                   }}
                   transition={{
-                    type: 'spring',
+                    type: "spring",
                     stiffness: 500,
                   }}
                   initial={{
@@ -170,7 +179,7 @@ const CardWork2 = ({ img, title, description, tags, link, linkCode, linkDeployed
                     scale: 1.3,
                   }}
                   transition={{
-                    type: 'spring',
+                    type: "spring",
                     stiffness: 500,
                   }}
                   initial={{
@@ -197,7 +206,7 @@ const CardWork2 = ({ img, title, description, tags, link, linkCode, linkDeployed
                     scale: 1.3,
                   }}
                   transition={{
-                    type: 'spring',
+                    type: "spring",
                     stiffness: 500,
                   }}
                   initial={{
@@ -223,7 +232,7 @@ const CardWork2 = ({ img, title, description, tags, link, linkCode, linkDeployed
                     scale: 1.3,
                   }}
                   transition={{
-                    type: 'spring',
+                    type: "spring",
                     stiffness: 500,
                   }}
                   initial={{

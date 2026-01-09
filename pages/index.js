@@ -1,24 +1,24 @@
-import Head from 'next/head';
-import { PlayContext } from './_app';
-import CardFolio from './../components/CardFolio';
-import IconLink from '../components/IconLink';
-import SocialLinks from './../components/SocialLinks';
-import '@fortawesome/fontawesome-free/css/all.css';
-import AllPagesLayout from './../layouts/allPagesLayout';
-import useTranslation from 'next-translate/useTranslation';
-import Dencrypt from './../components/Dencrypt';
-import Image from 'next/image';
-import { motion } from 'framer-motion';
+import Head from "next/head";
+import { PlayContext } from "./_app";
+import CardFolio from "./../components/CardFolio";
+import IconLink from "../components/IconLink";
+import SocialLinks from "./../components/SocialLinks";
+import "@fortawesome/fontawesome-free/css/all.css";
+import AllPagesLayout from "./../layouts/allPagesLayout";
+import useTranslation from "next-translate/useTranslation";
+import Dencrypt from "./../components/Dencrypt";
+import Image from "next/image";
+import { motion } from "framer-motion";
 
 const index = () => {
   let { t } = useTranslation();
 
   const values = [
-    t('common:dencrypt.1'),
-    t('common:dencrypt.2'),
-    t('common:dencrypt.3'),
-    t('common:dencrypt.4'),
-    t('common:dencrypt.5'),
+    t("common:dencrypt.1"),
+    t("common:dencrypt.2"),
+    t("common:dencrypt.3"),
+    t("common:dencrypt.4"),
+    t("common:dencrypt.5"),
   ];
 
   const imgVariants = {
@@ -56,7 +56,7 @@ const index = () => {
           <div className="grid w-full h-full mx-auto place-items-center">
             <div className="mt-24 ">
               <h1 className="text-nord3 text-7xl md:text-8xl xl:text-9xl dark:text-nord6 dark:text-shadow tangerine">
-                {t('common:greeting')}
+                {t("common:greeting")}
               </h1>
             </div>
 
@@ -67,24 +67,35 @@ const index = () => {
                 delay="animate__delay-4s"
                 to="/about"
                 icon="fas fa-user-circle"
-                title={t('common:pages.about')}
+                title={t("common:pages.about")}
               ></IconLink>
-              <IconLink delay="animate__delay-1s" to="/work" icon="fas fa-briefcase" title={t('common:pages.work')} />
+              <IconLink
+                delay="animate__delay-1s"
+                to="/work"
+                icon="fas fa-briefcase"
+                title={t("common:pages.work")}
+              />
 
               <IconLink
                 delay="animate__delay-3s"
                 to="/contact"
                 icon="fas fa-envelope"
-                title={t('common:pages.contact')}
+                title={t("common:pages.contact")}
               />
             </div>
             <div id="social-links " className="w-full mt-10 sm:max-w-md">
               <ul className="flex flex-wrap justify-around place-content-center">
                 <li>
-                  <SocialLinks icon="fab fa-linkedin" url="https://www.linkedin.com/in/luis-pinheiro" />
+                  <SocialLinks
+                    icon="fab fa-linkedin"
+                    url="https://www.linkedin.com/in/luis-pinheiro"
+                  />
                 </li>
                 <li>
-                  <SocialLinks icon="fab fa-dev" url="https://dev.to/luispinheiro" />
+                  <SocialLinks
+                    icon="fab fa-dev"
+                    url="https://dev.to/luispinheiro"
+                  />
                 </li>
                 <li>
                   <SocialLinks
@@ -95,7 +106,10 @@ const index = () => {
                 </li>
 
                 <li>
-                  <SocialLinks icon="fab fa-github" url="https://github.com/luis-pinheiro" />
+                  <SocialLinks
+                    icon="fab fa-github"
+                    url="https://github.com/luis-pinheiro"
+                  />
                 </li>
               </ul>
             </div>

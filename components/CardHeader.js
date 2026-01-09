@@ -1,7 +1,7 @@
-import Link from 'next/link';
-import '@fortawesome/fontawesome-free/css/all.css';
-import useTranslation from 'next-translate/useTranslation';
-import { motion } from 'framer-motion';
+import Link from "next/link";
+import "@fortawesome/fontawesome-free/css/all.css";
+import useTranslation from "next-translate/useTranslation";
+import { motion } from "framer-motion";
 
 const CardHeader = ({ icon, title }) => {
   let { t } = useTranslation();
@@ -14,11 +14,12 @@ const CardHeader = ({ icon, title }) => {
               className="flex items-center justify-center w-full px-4 py-2 text-base font-semibold text-center rounded-full shadow-md outline-none cursor-pointer dark:bg-nord4 dark:hover:bg-nord3 text-nord1 bg-nord8 dark:hover:text-shadow elevation-1 dark:hover:text-nord6 hover:bg-nord7 hover:elevation-2 "
               whileHover={{ scale: 1.3 }}
               transition={{
-                type: 'spring',
+                type: "spring",
                 stiffness: 500,
               }}
             >
-              <i className="mr-2 text-lg fas fa-arrow-left"></i> {t('common:goBackButton')}
+              <i className="mr-2 text-lg fas fa-arrow-left"></i>{" "}
+              {t("common:goBackButton")}
             </motion.span>
           </Link>
         </div>

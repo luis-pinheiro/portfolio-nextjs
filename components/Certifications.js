@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import Image from "next/image";
 
 const Certifications = ({ title, source, link }) => {
   return (
@@ -10,7 +10,7 @@ const Certifications = ({ title, source, link }) => {
           alt={title}
           width={500}
           height={350}
-          style={{ width: 'auto', height: 'auto' }}
+          style={{ width: "auto", height: "auto" }}
         />
       </a>
     </div>

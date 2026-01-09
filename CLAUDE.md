@@ -24,9 +24,10 @@ npm run tcv          # Tailwind config viewer
 ### Page Structure Pattern
 
 All pages follow this pattern:
+
 ```javascript
 const PageName = (props) => {
-  let { t } = useTranslation('namespace');
+  let { t } = useTranslation("namespace");
   // Page JSX
 };
 PageName.Layout = AllPagesLayout;
@@ -39,6 +40,7 @@ export default PageName;
 ### Global State Management
 
 Theme and navigation state are managed in `pages/_app.js` and passed down via props:
+
 - `isToggled` - dark/light theme toggle
 - `showNav` - navigation visibility
 
@@ -51,8 +53,8 @@ Theme and navigation state are managed in `pages/_app.js` and passed down via pr
 ### Translation Pattern
 
 ```javascript
-const { t } = useTranslation('namespace');
-t('namespace:key.subkey')
+const { t } = useTranslation("namespace");
+t("namespace:key.subkey");
 ```
 
 Translation files are in `locales/{en,pt,nl}/` directories. Page-to-namespace mapping is in `i18n.json`.

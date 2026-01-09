@@ -1,16 +1,25 @@
-import useTranslation from 'next-translate/useTranslation';
+import useTranslation from "next-translate/useTranslation";
 
 export default function ContactForm(props) {
   let { t } = useTranslation();
 
   return (
-    <form name="contact" action="/success" method="POST" data-netlify="true" className="w-full mx-auto p-7">
+    <form
+      name="contact"
+      action="/success"
+      method="POST"
+      data-netlify="true"
+      className="w-full mx-auto p-7"
+    >
       <div className="grid grid-cols-1 gap-6">
         <input type="hidden" name="form-name" value="contact" />
         <div className="block">
-          <label htmlFor="yourname" className="capitalize text-nord6 dark:text-shadow">
+          <label
+            htmlFor="yourname"
+            className="capitalize text-nord6 dark:text-shadow"
+          >
             {props.name}
-          </label>{' '}
+          </label>{" "}
           <br />
           <input
             type="text"
@@ -21,9 +30,12 @@ export default function ContactForm(props) {
           />
         </div>
         <div className="block">
-          <label htmlFor="youremail" className="capitalize text-nord6 dark:text-shadow">
+          <label
+            htmlFor="youremail"
+            className="capitalize text-nord6 dark:text-shadow"
+          >
             {props.email}
-          </label>{' '}
+          </label>{" "}
           <br />
           <input
             type="email"
@@ -34,9 +46,12 @@ export default function ContactForm(props) {
           />
         </div>
         <div className="block">
-          <label htmlFor="yourmessage" className="capitalize text-nord6 dark:text-shadow">
+          <label
+            htmlFor="yourmessage"
+            className="capitalize text-nord6 dark:text-shadow"
+          >
             {props.message}
-          </label>{' '}
+          </label>{" "}
           <br />
           <textarea
             name="message"
@@ -49,7 +64,7 @@ export default function ContactForm(props) {
           <button
             type="submit"
             className="block w-full max-w-md px-4 py-2 mx-auto text-xs font-bold uppercase align-middle rounded outline-none text-nord1 bg-nord14 elevation-1 hover:bg-nord7 hover:elevation-2 "
-            style={{ transition: 'all .15s ease' }}
+            style={{ transition: "all .15s ease" }}
           >
             {props.send}
           </button>

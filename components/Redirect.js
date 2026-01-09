@@ -1,7 +1,7 @@
-import { useRouter } from 'next/router';
+import { useRouter } from "next/router";
 
 export default function Page() {
   const router = useRouter();
 
-  return <span onClick={() => router.push('/about2')}>Click me</span>;
+  return <span onClick={() => router.push("/about2")}>Click me</span>;
 }

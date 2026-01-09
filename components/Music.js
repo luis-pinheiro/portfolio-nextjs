@@ -1,6 +1,6 @@
-import React, { useState, useEffect, useContext } from 'react';
-import { PlayContext } from './../pages/_app';
-import { motion } from 'framer-motion';
+import React, { useState, useEffect, useContext } from "react";
+import { PlayContext } from "./../pages/_app";
+import { motion } from "framer-motion";
 
 const useAudio = (url) => {
   const [audio] = useState(new Audio(url));
@@ -17,9 +17,9 @@ const useAudio = (url) => {
   }, [playing]);
 
   useEffect(() => {
-    audio.addEventListener('ended', () => setPlaying(false));
+    audio.addEventListener("ended", () => setPlaying(false));
     return () => {
-      audio.removeEventListener('ended', () => setPlaying(false));
+      audio.removeEventListener("ended", () => setPlaying(false));
     };
   }, []);
 
@@ -27,7 +27,7 @@ const useAudio = (url) => {
 };
 
 const Music = () => {
-  const [playing, toggle] = useAudio('./audio/ignition.mp3');
+  const [playing, toggle] = useAudio("./audio/ignition.mp3");
 
   const variants = {
     initial: {
@@ -50,21 +50,34 @@ const Music = () => {
     <motion.div
       id="music"
       className="fixed flex rounded-full z-70 right-7"
-      style={{ bottom: '105px' }}
+      style={{ bottom: "105px" }}
       variants={variants}
       initial="initial"
       animate="animate"
       whileHover="hover"
       transition={{
-        type: 'spring',
+        type: "spring",
         stiffness: 500,
       }}
     >
-      <label htmlFor="toggleMusic" className="flex items-center justify-center rounded-full cursor-pointer">
+      <label
+        htmlFor="toggleMusic"
+        className="flex items-center justify-center rounded-full cursor-pointer"
+      >
         <div className="relative rounded-full ">
-          <input id="toggleMusic" type="checkbox" className="hidden" checked={playing} onChange={toggle} />
+          <input
+            id="toggleMusic"
+            type="checkbox"
+            className="hidden"
+            checked={playing}
+            onChange={toggle}
+          />
           <div className="flex items-center justify-center w-8 h-8 text-xs border-2 rounded-full bg-nord3 border-nord6 dark:bg-nord6 dark:text-nord3 dark:border-nord3 elevation-5 z-70 text-nord4">
-            {playing ? <i className="absolute fas fa-pause"></i> : <i className="absolute fas fa-play"></i>}
+            {playing ? (
+              <i className="absolute fas fa-pause"></i>
+            ) : (
+              <i className="absolute fas fa-play"></i>
+            )}
           </div>
         </div>
       </label>

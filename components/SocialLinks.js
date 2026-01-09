@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { motion } from "framer-motion";
 
 const SocialLinks = ({ className, icon, url }) => {
   const variants = {
@@ -32,7 +32,7 @@ const SocialLinks = ({ className, icon, url }) => {
       animate="animate"
       whileHover="hover"
       transition={{
-        type: 'spring',
+        type: "spring",
         stiffness: 500,
       }}
       exit="exit"
@@ -42,7 +42,9 @@ const SocialLinks = ({ className, icon, url }) => {
         href={url}
         target="_blank"
       >
-        <i className={`${icon} text-nord3 dark:text-nord6 dark:hover:text-nord5 dark:text-shadow `}></i>
+        <i
+          className={`${icon} text-nord3 dark:text-nord6 dark:hover:text-nord5 dark:text-shadow `}
+        ></i>
       </a>
     </motion.div>
   );

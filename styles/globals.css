@@ -11,22 +11,22 @@ body {
 
 @font-face {
   font-family: tangerine;
-  src: url('/fonts/Tangerine/Tangerine-Regular.ttf');
+  src: url("/fonts/Tangerine/Tangerine-Regular.ttf");
   font-display: swap;
 }
 @font-face {
   font-family: oswald;
-  src: url('/fonts/Oswald/Oswald-VariableFont_wght.ttf');
+  src: url("/fonts/Oswald/Oswald-VariableFont_wght.ttf");
   font-display: swap;
 }
 @font-face {
-  font-family: 'Source Code Pro';
-  src: url('/fonts/Source_Code_Pro/SourceCodePro-Regular.ttf');
+  font-family: "Source Code Pro";
+  src: url("/fonts/Source_Code_Pro/SourceCodePro-Regular.ttf");
   font-display: swap;
 }
 
 body {
-  font-family: 'Oswald', sans-serif;
+  font-family: "Oswald", sans-serif;
 }
 
 .img-card {
@@ -50,15 +50,15 @@ input:checked ~ .toggle__dot {
 /* End Toggle Button */
 
 .oswald {
-  font-family: 'Oswald', serif;
+  font-family: "Oswald", serif;
 }
 
 .tangerine {
-  font-family: 'Tangerine', serif;
+  font-family: "Tangerine", serif;
 }
 
 .code {
-  font-family: 'Source Code Pro', monospace;
+  font-family: "Source Code Pro", monospace;
 }
 
 .tag {
@@ -83,7 +83,12 @@ header,
   left: 0;
   width: 100%;
   height: 3px;
-  background: linear-gradient(90deg, rgba(0, 104, 249, 0) 0%, rgba(255, 255, 255, 1) 75%, rgba(0, 104, 249, 1) 100%);
+  background: linear-gradient(
+    90deg,
+    rgba(0, 104, 249, 0) 0%,
+    rgba(255, 255, 255, 1) 75%,
+    rgba(0, 104, 249, 1) 100%
+  );
   animation: animate1 5s linear infinite;
 }
 /* add keyframes for animation*/
@@ -103,7 +108,12 @@ header,
   width: 3px;
   height: 100%;
 
-  background: linear-gradient(180deg, rgba(0, 104, 249, 0) 0%, rgba(255, 255, 255, 1) 75%, rgba(0, 104, 249, 1) 100%);
+  background: linear-gradient(
+    180deg,
+    rgba(0, 104, 249, 0) 0%,
+    rgba(255, 255, 255, 1) 75%,
+    rgba(0, 104, 249, 1) 100%
+  );
   animation: animate2 5s linear infinite;
   animation-delay: 6.25s;
 }
@@ -125,7 +135,12 @@ header,
   width: 100%;
   height: 3px;
 
-  background: linear-gradient(270deg, rgba(0, 104, 249, 0) 0%, rgba(255, 255, 255, 1) 75%, rgba(0, 104, 249, 1) 100%);
+  background: linear-gradient(
+    270deg,
+    rgba(0, 104, 249, 0) 0%,
+    rgba(255, 255, 255, 1) 75%,
+    rgba(0, 104, 249, 1) 100%
+  );
   animation: animate3 5s linear infinite;
 }
 @keyframes animate3 {
@@ -144,7 +159,12 @@ header,
   width: 3px;
   height: 100%;
 
-  background: linear-gradient(360deg, rgba(0, 104, 249, 0) 0%, rgba(255, 255, 255, 1) 75%, rgba(0, 104, 249, 1) 100%);
+  background: linear-gradient(
+    360deg,
+    rgba(0, 104, 249, 0) 0%,
+    rgba(255, 255, 255, 1) 75%,
+    rgba(0, 104, 249, 1) 100%
+  );
   animation: animate4 5s linear infinite;
   animation-delay: 6.25s;
 }

@@ -1,14 +1,14 @@
-import React, { useState } from 'react';
-import Switch from './../components/Switch2';
-import 'tailwindcss/tailwind.css';
-import '../styles/globals.css';
-import SpeechNavigation from './../components/SpeechNavigation';
-import SwitchToEn from '../components/SwitchToEn';
-import SwitchToPt from '../components/SwitchToPt';
-import SwitchToNl from '../components/SwitchToNl';
-import FloatingButton from './../components/FloatingButton';
-import { AnimatePresence } from 'framer-motion';
-import { useRouter } from 'next/router';
+import React, { useState } from "react";
+import Switch from "./../components/Switch2";
+import "tailwindcss/tailwind.css";
+import "../styles/globals.css";
+import SpeechNavigation from "./../components/SpeechNavigation";
+import SwitchToEn from "../components/SwitchToEn";
+import SwitchToPt from "../components/SwitchToPt";
+import SwitchToNl from "../components/SwitchToNl";
+import FloatingButton from "./../components/FloatingButton";
+import { AnimatePresence } from "framer-motion";
+import { useRouter } from "next/router";
 
 function MyApp({ Component, pageProps }) {
   const [isToggled, setIsToggled] = useState(false);
@@ -24,7 +24,7 @@ function MyApp({ Component, pageProps }) {
   }
 
   function handleExitComplete() {
-    if (typeof window !== 'undefined') {
+    if (typeof window !== "undefined") {
       window.scrollTo({ top: 0 });
     }
   }
@@ -32,7 +32,7 @@ function MyApp({ Component, pageProps }) {
   return (
     <div
       className={`relative flex flex-col justify-center min-h-screen align-middle bg-center bg-no-repeat bg-cover
-       ${isToggled ? 'dark' : ''} bg-profitcreations effect7`}
+       ${isToggled ? "dark" : ""} bg-profitcreations effect7`}
     >
       <div>
         <AnimatePresence mode="wait" onExitComplete={handleExitComplete}>
@@ -40,7 +40,11 @@ function MyApp({ Component, pageProps }) {
         </AnimatePresence>
         {showNav && (
           <div>
-            <Switch isToggled={isToggled} onToggle={() => setIsToggled(!isToggled)} setShowNav={setShowNav} />
+            <Switch
+              isToggled={isToggled}
+              onToggle={() => setIsToggled(!isToggled)}
+              setShowNav={setShowNav}
+            />
 
             <SwitchToPt setShowNav={setShowNav} />
             <SwitchToNl setShowNav={setShowNav} />

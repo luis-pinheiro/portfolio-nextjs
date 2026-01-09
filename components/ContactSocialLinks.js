@@ -1,5 +1,5 @@
-import '@fortawesome/fontawesome-free/css/all.css';
-import { motion } from 'framer-motion';
+import "@fortawesome/fontawesome-free/css/all.css";
+import { motion } from "framer-motion";
 
 const ContactSocialLinks = ({ link, icon, text, title }) => {
   return (
@@ -21,11 +21,11 @@ const ContactSocialLinks = ({ link, icon, text, title }) => {
           scale: 1.3,
         }}
         transition={{
-          type: 'spring',
+          type: "spring",
           stiffness: 500,
         }}
       >
-        {' '}
+        {" "}
         <i className={icon} title={title}></i> {text}
       </motion.a>
     </li>

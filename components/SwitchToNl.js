@@ -1,7 +1,7 @@
-import React from 'react';
-import { useRouter } from 'next/router';
-import Link from 'next/link';
-import { motion } from 'framer-motion';
+import React from "react";
+import { useRouter } from "next/router";
+import Link from "next/link";
+import { motion } from "framer-motion";
 
 export default function SwitchToNl() {
   let router = useRouter();
@@ -26,13 +26,13 @@ export default function SwitchToNl() {
       <Link href={router.asPath} locale="nl">
         <motion.span
           className="fixed block right-7 z-70 cursor-pointer"
-          style={{ bottom: '148px' }}
+          style={{ bottom: "148px" }}
           variants={variants}
           initial="initial"
           animate="animate"
           whileHover="hover"
           transition={{
-            type: 'spring',
+            type: "spring",
             stiffness: 500,
           }}
         >

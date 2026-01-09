@@ -1,6 +1,6 @@
-import Link from 'next/link';
-import 'animate.css/animate.css';
-import { motion } from 'framer-motion';
+import Link from "next/link";
+import "animate.css/animate.css";
+import { motion } from "framer-motion";
 
 const iconLink = ({ to, icon, title, delay }) => {
   const variants = {
@@ -25,7 +25,7 @@ const iconLink = ({ to, icon, title, delay }) => {
       animate="animate"
       whileHover="hover"
       transition={{
-        type: 'spring',
+        type: "spring",
         stiffness: 500,
       }}
       exit={{

@@ -1,21 +1,21 @@
-import CardFolio from '../components/CardFolio';
-import CardHeader from '../components/CardHeader';
-import '@fortawesome/fontawesome-free';
+import CardFolio from "../components/CardFolio";
+import CardHeader from "../components/CardHeader";
+import "@fortawesome/fontawesome-free";
 // import CardWork from '../components/CardWork';
-import CardWork from '../components/CardWork2';
-import AllPagesLayout from '../layouts/allPagesLayout';
-import useTranslation from 'next-translate/useTranslation';
-import Head from 'next/head';
+import CardWork from "../components/CardWork2";
+import AllPagesLayout from "../layouts/allPagesLayout";
+import useTranslation from "next-translate/useTranslation";
+import Head from "next/head";
 
 const work = (props) => {
-  let { t } = useTranslation('work');
+  let { t } = useTranslation("work");
   return (
     <div>
       <Head>
         <title>Luis Pinheiro | Portfolio</title>
         <link rel="icon" href="./favicon_io/favicon.ico" />
       </Head>
-      <CardHeader icon="fas fa-briefcase" title={t('common:pages.work')} />
+      <CardHeader icon="fas fa-briefcase" title={t("common:pages.work")} />
 
       <CardFolio classes="">
         <div className="container grid w-full h-full px-5 mx-auto mb-28 gap-7 lg:pt-20 lg:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4 auto-rows-auto">
@@ -43,8 +43,8 @@ const work = (props) => {
 
           <CardWork
             img="/images/portfolio/profitcreations.png"
-            title={t('work:oldPortfolio.title')}
-            description={t('work:oldPortfolio.description')}
+            title={t("work:oldPortfolio.title")}
+            description={t("work:oldPortfolio.description")}
             tags="BOOTSTRAP JQUERY SASS gulp materialize-css t-scroll"
             link="https://luis-pinheiro.github.io/"
             linkCode="https://github.com/luis-pinheiro/luis-pinheiro.github.io"

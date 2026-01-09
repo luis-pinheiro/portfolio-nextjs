@@ -1,11 +1,11 @@
-import React, { useEffect } from 'react';
-import { useDencrypt } from 'use-dencrypt-effect';
+import React, { useEffect } from "react";
+import { useDencrypt } from "use-dencrypt-effect";
 
 const Dencrypt = (props) => {
   let values = props.values;
 
   const options = {
-    chars: '!<>-_\\/[]{}—=+*^?#________',
+    chars: "!<>-_\\/[]{}—=+*^?#________",
   };
 
   const { result, dencrypt } = useDencrypt(options);

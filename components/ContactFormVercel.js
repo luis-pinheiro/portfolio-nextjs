@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import axios from 'axios';
+import React, { useState } from "react";
+import axios from "axios";
 
 export default function ContactFormVercel(props) {
   const [status, setStatus] = useState({
@@ -8,8 +8,8 @@ export default function ContactFormVercel(props) {
     info: { error: false, msg: null },
   });
   const [inputs, setInputs] = useState({
-    email: '',
-    message: '',
+    email: "",
+    message: "",
   });
   const handleServerResponse = (ok, msg) => {
     if (ok) {
@@ -19,8 +19,8 @@ export default function ContactFormVercel(props) {
         info: { error: false, msg: msg },
       });
       setInputs({
-        email: '',
-        message: '',
+        email: "",
+        message: "",
       });
     } else {
       setStatus({
@@ -44,8 +44,8 @@ export default function ContactFormVercel(props) {
     e.preventDefault();
     setStatus((prevStatus) => ({ ...prevStatus, submitting: true }));
     axios({
-      method: 'POST',
-      url: 'https://formspree.io/f/xyybvboa',
+      method: "POST",
+      url: "https://formspree.io/f/xyybvboa",
       data: inputs,
     })
       .then((response) => {
@@ -60,7 +60,10 @@ export default function ContactFormVercel(props) {
       <form onSubmit={handleOnSubmit} className="w-full mx-auto p-5">
         <div className="grid grid-cols-1 gap-6">
           <div className="block">
-            <label htmlFor="email" className="capitalize text-nord6 dark:text-shadow">
+            <label
+              htmlFor="email"
+              className="capitalize text-nord6 dark:text-shadow"
+            >
               {props.email}
             </label>
             <input
@@ -75,7 +78,10 @@ export default function ContactFormVercel(props) {
           </div>
 
           <div className="block">
-            <label htmlFor="message" className="capitalize text-nord6 dark:text-shadow">
+            <label
+              htmlFor="message"
+              className="capitalize text-nord6 dark:text-shadow"
+            >
               {props.message}
             </label>
             <textarea
@@ -91,17 +97,25 @@ export default function ContactFormVercel(props) {
             type="submit"
             disabled={status.submitting}
             className="block w-full max-w-md px-4 py-2 mx-auto text-xs font-bold uppercase align-middle rounded outline-none text-nord1 bg-nord14 elevation-1 hover:bg-nord7 hover:elevation-2 "
-            style={{ transition: 'all .15s ease' }}
+            style={{ transition: "all .15s ease" }}
           >
-            {!status.submitting ? (!status.submitted ? props.send : props.submitted) : `${props.sending}...`}
+            {!status.submitting
+              ? !status.submitted
+                ? props.send
+                : props.submitted
+              : `${props.sending}...`}
           </button>
         </div>
         <div>
           {status.info.error && (
-            <div className="p-4 mt-2 text-center rounded error bg-nord11 text-nord0 elevation-2">{props.error}</div>
+            <div className="p-4 mt-2 text-center rounded error bg-nord11 text-nord0 elevation-2">
+              {props.error}
+            </div>
           )}
           {!status.info.error && status.info.msg && (
-            <p className="p-4 mt-2 text-center rounded error bg-nord14 text-nord0 elevation-2">{status.info.msg}</p>
+            <p className="p-4 mt-2 text-center rounded error bg-nord14 text-nord0 elevation-2">
+              {status.info.msg}
+            </p>
           )}
         </div>
       </form>

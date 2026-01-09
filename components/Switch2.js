@@ -1,4 +1,4 @@
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion, AnimatePresence } from "framer-motion";
 
 const Switch = ({ isToggled, onToggle }) => {
   const variants = {
@@ -26,13 +26,13 @@ const Switch = ({ isToggled, onToggle }) => {
     <motion.div
       id="switch"
       className="fixed flex rounded-full z-70 right-7"
-      style={{ bottom: '232px' }}
+      style={{ bottom: "232px" }}
       variants={variants}
       initial="initial"
       animate="animate"
       whileHover="hover"
       transition={{
-        type: 'spring',
+        type: "spring",
         stiffness: 500,
       }}
     >
@@ -46,10 +46,20 @@ const Switch = ({ isToggled, onToggle }) => {
           {/* toggle  */}
           <div className="relative rounded-full ">
             {/* input */}
-            <input id="toogleA" type="checkbox" className="hidden" checked={isToggled} onChange={onToggle} />
+            <input
+              id="toogleA"
+              type="checkbox"
+              className="hidden"
+              checked={isToggled}
+              onChange={onToggle}
+            />
             {/* line */}
             <div className="flex items-center justify-center w-8 h-8 text-xs border-2 rounded-full bg-nord3 border-nord6 dark:bg-nord6 dark:text-nord3 dark:border-nord3 elevation-5 z-70 text-nord4">
-              {isToggled ? <i className="absolute fas fa-sun"></i> : <i className="absolute fas fa-moon"></i>}
+              {isToggled ? (
+                <i className="absolute fas fa-sun"></i>
+              ) : (
+                <i className="absolute fas fa-moon"></i>
+              )}
             </div>
             {/* dot */}
           </div>
